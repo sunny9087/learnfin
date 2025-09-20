@@ -1,21 +1,41 @@
-[200~venv*/
+# ========================
+# Python / FastAPI
+# ========================
+venv*/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
 *.sqlite3
 *.db
 
-# Node / React
+# Bytecode + cache
+*.pyd
+*.pyo
+
+# Pytest cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ========================
+# Node / React (frontend)
+# ========================
 node_modules/
 dist/
 build/
 *.log
-.env
-.env.local
 
-# Editors / OS
+# Env files
+.env
+.env.*
+!.env.example   # keep example env if you create one
+
+# ========================
+# Editors / OS junk
+# ========================
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Windows specific
+*.lnk
