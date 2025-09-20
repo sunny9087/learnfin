@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* Ensure root containers take full height */
+@layer base {
+  html, body, #root {
+    @apply h-full;
+  }
+
+  body {
+    @apply bg-slate-950 text-slate-100;
+    margin: 0;
+    min-width: 320px;
+    min-height: 100%;
+  }
+}
+
+/* typography + small helpers (kept minimal) */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+}
+
+a { font-weight: 500; color: #646cff; text-decoration: inherit; }
+a:hover { color: #535bf2; }
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #111827;
+  cursor: pointer;
+}
+button:hover { border-color: #646cff; }

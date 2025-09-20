@@ -1,0 +1,77 @@
+/* ---------- Global page / background (NEW) ---------- */
+/* Ensure html/body/root take full height so background always covers the page */
+html, body, #root {
+  height: 100%;
+  margin: 0;            /* remove default body margin */
+}
+
+/* Global LearnFin background (dark blue gradient) */
+body {
+  background: linear-gradient(180deg, #041025 0%, #07122a 100%);
+  color: #e6eef8;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---------- Your existing layout rules (kept) ---------- */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  /* keep content cards readable on the global background */
+}
+
+/* small tweak: make sure any white cards have subtle shadow and rounded corners */
+.card {
+  padding: 2em;
+  background: rgba(255,255,255,0.03); /* very subtle glass effect — adjust to taste */
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(2,6,23,0.5);
+}
+
+/* ---------- Logo ------------------------------------- */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #ffbc64ef);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* small utility: ensure top-level nav buttons contrast on dark bg */
+.nav-button {
+  background: rgba(255,255,255,0.06);
+  color: #e6eef8;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+/* ---------- Animations -------------------------------- */
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* ---------- Accessibility / print / helpers ------------ */
+.read-the-docs {
+  color: #888;
+}
+
+/* ---------- Responsive small-screen tweaks ------------ */
+@media (max-width: 768px) {
+  #root { padding: 1rem; }
+  .logo { height: 4.5em; padding: 1rem; }
+}

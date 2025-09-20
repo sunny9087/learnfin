@@ -1,0 +1,21 @@
+[200~venv*/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Node / React
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.local
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
